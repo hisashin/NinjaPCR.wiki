@@ -12,9 +12,6 @@ The software of NinjaPCR is implemented as an App on Google Chrome which support
 OpenPCR's software is implemented as an Adobe AIR app but unfortunately the development of Adobe AIR platform is discontinued.
 http://helpx.adobe.com/air/kb/install-32-bit-air-linux.html
 
-* **Arduino and motor driver module can be reused**   
-In OpenPCR, Arduino firmware was overwritten because it must work as USB memory on Adobe AIR and it cannot be reused as Arduino without special tool.We switched app to Google Chrome so that you can reuse Arduino after experiments.Powerful motor driver Pololu MD01B is also removable so you can use it for other purposes. 
-
 * **The user interface is enhanced**   
 Some features are added to the user interface of OpenPCR. 
     * Temperature meters
