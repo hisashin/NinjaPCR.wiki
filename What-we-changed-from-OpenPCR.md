@@ -19,7 +19,7 @@ Some features are added to the user interface of OpenPCR.
     * CSV logs
 
 * **Modules are easy to re-use**   
-OpenPCR disables Arduino's feature in order to be used as a USB storage. However, Makers Toy PCR uses Arduino boards without disabling the basic features in order that users can easily update the firmware and reuse them for other purposes. The motor driver is separated from the main circuit board as a multi-purpose module.
+OpenPCR disables Arduino's feature in order to be used as a USB storage by Adobe Air application.NinjaPCR uses Arduino boards without as it is so that anyone can update its software easily and reuse it for other purposes. Motor driver can also be separated from board to reuse as a multi-purpose module.We expect it to be used other purpose like cleaning water,emergency pump and so on.
 
 * **Bending metal parts**   
 We changed some designs of metal parts to decrease count and easy to build by bending instead of milling.
