@@ -13,7 +13,7 @@ OpenPCR's software is implemented as an Adobe AIR app but unfortunately the deve
 http://helpx.adobe.com/air/kb/install-32-bit-air-linux.html
 
 * **The user interface is enhanced**   
-LCD is removed and all parameters and new features are added to Chrome app.
+LCD is removed and all parameters and new features are added to Chrome UI.
     * Temperature meters
     * Temperature graph
     * CSV logs
