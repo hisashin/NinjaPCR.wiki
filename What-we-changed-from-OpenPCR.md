@@ -8,12 +8,12 @@ You can assemble NinjaPCR detaching from junk PCs.
 NinjaPCR is designed to fit both ATX and SFX power supply units, while OpenPCR supports only SFX. ATX is more popular than SFX.You need to cut proper side board when you switch from ATX to SFX.
 
 * **Available on many platforms, including Linux**   
-Software of NinjaPCR is implemented as an application of Google Chrome supporting Windows, Mac OS X, Linux and Chrome OS.
+Software of NinjaPCR is implemented as an application of [Google Chrome Packaged App](http://developer.chrome.com/apps/about_apps.html) supporting Windows, Mac OS X, Linux and Chrome OS.
 OpenPCR's software is implemented as an Adobe AIR app but unfortunately the development of Adobe AIR platform is discontinued.
 http://helpx.adobe.com/air/kb/install-32-bit-air-linux.html
 
 * **The user interface is enhanced**   
-Some features are added to the user interface of OpenPCR. 
+LCD is removed and all parameters and new features are added to Chrome app.
     * Temperature meters
     * Temperature graph
     * CSV logs
