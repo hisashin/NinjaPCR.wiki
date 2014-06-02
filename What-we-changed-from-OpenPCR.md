@@ -1,8 +1,7 @@
 What's different from OpenPCR?
 
-* **Supports LGA1156 standard heat sinks**   
-The box of NinjaPCR is designed to fit most of standard LGA1156 heat sinks like photo.
-You can assemble NinjaPCR detaching from junk PCs.
+* **Supports most of LGA1156 side-fan Heat sinks**   
+The box of NinjaPCR is designed to fit most of heat sinks. You can assemble NinjaPCR detaching from junk PCs.
 
 * **Supports ATX and SFX power supply units**   
 NinjaPCR is designed to fit both ATX and SFX power supply units, while OpenPCR supports only SFX. ATX is more popular than SFX.You need to cut proper side board when you switch from [ATX](https://github.com/hisashin/NinjaPCR/blob/master/cad/3d/BodyWood/n701_main_right_ATX.stl) to [SFX](https://github.com/hisashin/NinjaPCR/blob/master/cad/3d/BodyWood/n701_main_right_SFX.stl).
