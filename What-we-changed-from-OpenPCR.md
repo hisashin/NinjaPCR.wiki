@@ -1,7 +1,7 @@
 What's different from OpenPCR?
 
-* **Supports most of LGA1156 side-fan Heat sinks**   
-The box of NinjaPCR is designed to fit most of heat sinks.
+* **Supports LGA1156 standard heat sinks**   
+The box of NinjaPCR is designed to fit most of standard LGA1156 heat sinks like photo.
 You can assemble NinjaPCR detaching from junk PCs.
 
 * **Supports ATX and SFX power supply units**   
