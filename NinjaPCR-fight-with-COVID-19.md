@@ -1,4 +1,4 @@
-We are upgrading NinjaPCR to open source affordable (kit parts price will be USD300 or less) Real Time PCR. Our NinjaPCR is closest to the goal but THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
+We are upgrading NinjaPCR into **Open-sourced affordable (kit parts price will be less than USD300) Real-Time PCR**. Our NinjaPCR is closest to the goal but THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
 
 ### Facts
 
