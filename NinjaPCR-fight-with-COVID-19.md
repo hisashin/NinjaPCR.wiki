@@ -38,7 +38,7 @@ Because our NinjaPCR is only one thermal cycler that completes these features.
 
 3. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
 
-4. Expensive commercial Real Time PCR(s) and expendables : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan.
+4. [Donation](https://paypal.me/ninjapcr) : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan.
 
 ### References
 
