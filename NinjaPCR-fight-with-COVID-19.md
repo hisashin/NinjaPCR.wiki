@@ -1,0 +1,44 @@
+We are preparing to upgrade NinjaPCR into open source affordable (kit parts price will be USD300 or less) Real Time PCR. Our NinjaPCR is closest to the goal but THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
+
+Facts
+
+1. Real-Time is in need : Typical thermal cycler including current NinjaPCR can be used to test COVID-19 but too many post-processes including electrophoresis are required and that wastes time. So Real Time PCR is mainly used in official tests.
+
+2. More sensitive than immunochromatography in exchange for risk of contamination : less than 100 virus RNA is enough to detect while immunochromato needs more than 10^4. Even though immunochromato is cheaper and faster, it cannot be used in early stage. That's reason why both are irreplaceable. Sometimes Real Time PCR is too sensitive and easily amplify contaminated RNA that may induce a panic if people without proper knowledge overissue self-test.
+
+3. Multipurpose : Real Time PCR can be used to test not only COVID-19 but also most of all infectious diseases and others like meat detection, food allergens.
+
+Plans
+
+1. Support at least FAM that's enough to detect COVID-19. Multiplex is better.
+
+2. WiFi and most precise thermal control with simulation model (we believe only NinjaPCR has achieved as open source thermal cycler. thermometer on well holder or heater is not enough) will be inherited.
+
+3. I will remove peltier and it will look like miniPCR. It will cover from room temperature to 100℃.
+
+4. Chai qPCR (Apache License v2.0) is 6 year old project. Ours should be more challenging but no idea what's in need.
+
+5. I think everything should be opened under GPL v3 instead of Apache License v2.0 to keep things opened.
+
+Need Help
+
+1. Discussions (Social) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
+
+2. Disucssions (Technical) : As Plans4, I need comments and advises from frequent Real Time PCR users. What kind of features shall I add to/cut from Chai qPCR?
+
+3. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
+
+4. Commercial Real Time PCR(s) and expensive expendables : To compare the results, I must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). We're currently based in Tokyo Japan.
+
+5. Maybe more. I will add them later.
+
+References
+
+1. NinjaPCR : thermal cycler we made deriving from OpenPCR. (Open sourced / Kit / USD499)
+https://github.com/hisashin/NinjaPCR
+
+2. Chai qPCR : Real Time PCR (Open sourced / Assembled / USD4499-)
+https://www.chaibio.com/openqpcr
+
+3. miniPCR : thermal cycler (Close sourced / Assembled / USD650)
+https://www.minipcr.com/
