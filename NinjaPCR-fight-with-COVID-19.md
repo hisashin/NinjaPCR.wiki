@@ -32,13 +32,13 @@ Because our NinjaPCR is only one thermal cycler that completes these features.
 
 ### Need Help
 
-1. [Discussion (Social)](https://github.com/hisashin/NinjaPCR/issues/16) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
+1. [Donation](https://paypal.me/ninjapcr) : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan.
 
-2. [Discussion (Technical)](https://github.com/hisashin/NinjaPCR/issues/17) : As Plans4, I need comments and advises from frequent Real Time PCR users. What kind of features shall I add to/cut from Chai qPCR?
+2. [Discussion (Social)](https://github.com/hisashin/NinjaPCR/issues/16) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
 
-3. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
+3. [Discussion (Technical)](https://github.com/hisashin/NinjaPCR/issues/17) : As Plans4, I need comments and advises from frequent Real Time PCR users. What kind of features shall I add to/cut from Chai qPCR?
 
-4. [Donation](https://paypal.me/ninjapcr) : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan.
+4. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
 
 ### References
 
