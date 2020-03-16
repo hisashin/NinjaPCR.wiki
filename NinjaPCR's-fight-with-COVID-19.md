@@ -30,7 +30,7 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 5. I think everything should be opened under GPL v3 instead of Apache License v2.0 to keep things opened.
 
-6. We will write console from scratch with event-driven modern programming.
+6. We will rewrite console from scratch with event-driven modern programming instead of infinite loop.
 
 ### Need Help
 
