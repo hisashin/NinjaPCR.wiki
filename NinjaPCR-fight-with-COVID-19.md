@@ -12,11 +12,11 @@ We are upgrading NinjaPCR into **Open-sourced easy-to-use affordable (kit parts 
 
 Because our NinjaPCR is only one thermal cycler that completes these features.
 
-1. Open sourced under GPL v3 license, anyone can use but it must be opened.
+1. Open sourced under [GPL v3 license](https://www.gnu.org/licenses/gpl-3.0.en.html) : Everything is open, anyone can use but it must be opened too.
 
 2. Most precise temperature control with simulation model : thermometer on well holder or heater is not enough.
 
-3. Support WiFi : PC is not needed. You can use it with phones. [Access Point Mode](https://github.com/hisashin/NinjaPCR-web) allows you to be offline.
+3. Support WiFi : PC is not needed. You can use it with iOS/Android phones. [Access Point Mode](https://github.com/hisashin/NinjaPCR-web) allows you to be offline.
 
 ### Plans
 
