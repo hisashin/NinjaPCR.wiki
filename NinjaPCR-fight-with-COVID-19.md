@@ -1,4 +1,4 @@
-We are upgrading NinjaPCR into **Open-sourced affordable (kit parts price will be less than USD300) Real-Time PCR**. Our NinjaPCR is closest to the goal but THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
+We are upgrading NinjaPCR into **Open-sourced easy-to-use affordable (kit parts price will be less than USD300) Real-Time PCR**. THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
 
 ### Facts
 
@@ -8,11 +8,21 @@ We are upgrading NinjaPCR into **Open-sourced affordable (kit parts price will b
 
 3. Multipurpose : Real Time PCR can be used to test not only COVID-19 but also most of all infectious diseases and others like meat detection, food allergens.
 
+### Why NinjaPCR is closest to the goal
+
+Our NinjaPCR is only one thermal cycler that completes these features required for open sourced Real-Time PCR
+
+1. Open sourced under GPL v3 license, anyone can use but it must be opened.
+
+2. Most precise temperature control with simulation model : thermometer on well holder or heater is not enough.
+
+3. Support WiFi : PC is not needed. You can use it with phones. [Access Point Mode](https://github.com/hisashin/NinjaPCR-web) allows you to be offline.
+
 ### Plans
 
 1. Support at least FAM that's enough to detect COVID-19. Multiplex is better.
 
-2. WiFi and most precise thermal control with simulation model (we believe only NinjaPCR has achieved as open source thermal cycler. thermometer on well holder or heater is not enough) will be inherited.
+2. WiFi and most precise thermal control with simulation model will be inherited.
 
 3. I will remove peltier and it will look like [miniPCR](https://www.minipcr.com/). It will cover from room temperature to 100℃.
 
