@@ -10,7 +10,7 @@ We are upgrading NinjaPCR into **Open-sourced easy-to-use affordable Real-Time P
 
 ### Why NinjaPCR is closest to the goal
 
-Because our NinjaPCR is only one thermal cycler that completes these features.
+Because our NinjaPCR is only one thermal cycler in the world that completes these features.
 
 1. Open sourced under [GPL v3 license](https://www.gnu.org/licenses/gpl-3.0.en.html) : Everything is open, anyone can use but it must be opened too.
 
