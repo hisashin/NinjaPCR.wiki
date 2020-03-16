@@ -1,6 +1,6 @@
 We are preparing to upgrade NinjaPCR into open source affordable (kit parts price will be USD300 or less) Real Time PCR. Our NinjaPCR is closest to the goal but THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
 
-Facts
+### Facts
 
 1. Real-Time is in need : Typical thermal cycler including current NinjaPCR can be used to test COVID-19 but too many post-processes including electrophoresis are required and that wastes time. So Real Time PCR is mainly used in official tests.
 
@@ -8,19 +8,19 @@ Facts
 
 3. Multipurpose : Real Time PCR can be used to test not only COVID-19 but also most of all infectious diseases and others like meat detection, food allergens.
 
-Plans
+### Plans
 
 1. Support at least FAM that's enough to detect COVID-19. Multiplex is better.
 
 2. WiFi and most precise thermal control with simulation model (we believe only NinjaPCR has achieved as open source thermal cycler. thermometer on well holder or heater is not enough) will be inherited.
 
-3. I will remove peltier and it will look like miniPCR. It will cover from room temperature to 100℃.
+3. I will remove peltier and it will look like [miniPCR](https://www.minipcr.com/). It will cover from room temperature to 100℃.
 
-4. Chai qPCR (Apache License v2.0) is 6 year old project. Ours should be more challenging but no idea what's in need.
+4. [Chai qPCR](https://www.chaibio.com/openqpcr) (Apache License v2.0) is 6 year old project. Ours should be more challenging but no idea what's in need.
 
 5. I think everything should be opened under GPL v3 instead of Apache License v2.0 to keep things opened.
 
-Need Help
+### Need Help
 
 1. Discussions (Social) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
 
@@ -32,13 +32,10 @@ Need Help
 
 5. Maybe more. I will add them later.
 
-References
+### References
 
-1. NinjaPCR : thermal cycler we made deriving from OpenPCR. (Open sourced / Kit / USD499)
-https://github.com/hisashin/NinjaPCR
+1. [NinjaPCR](https://github.com/hisashin/NinjaPCR) : thermal cycler we made deriving from OpenPCR. (Open sourced / Kit / USD499)
 
-2. Chai qPCR : Real Time PCR (Open sourced / Assembled / USD4499-)
-https://www.chaibio.com/openqpcr
+2. [Chai qPCR](https://www.chaibio.com/openqpcr) : Real Time PCR (Open sourced / Assembled / USD4499-)
 
-3. miniPCR : thermal cycler (Close sourced / Assembled / USD650)
-https://www.minipcr.com/
+3. [miniPCR](https://www.minipcr.com/) : thermal cycler (Close sourced / Assembled / USD650)
