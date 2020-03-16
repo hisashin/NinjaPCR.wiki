@@ -1,6 +1,6 @@
 Real-Time PCR Upgrade Reports
 ---
-* [NinjaPCR's fight with COVID-19](https://github.com/hisashin/NinjaPCR/wiki/NinjaPCR's-fight-with-COVID-19)
+* 2020 Mar 17 : [NinjaPCR's fight with COVID-19](https://github.com/hisashin/NinjaPCR/wiki/NinjaPCR's-fight-with-COVID-19)
 
 Customer Support
 ---
