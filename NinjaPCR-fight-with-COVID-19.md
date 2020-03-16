@@ -22,15 +22,13 @@ We are upgrading NinjaPCR to open source affordable (kit parts price will be USD
 
 ### Need Help
 
-1. Discussions (Social) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
+1. [Discussion (Social)](https://github.com/hisashin/NinjaPCR/issues/16) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
 
-2. Disucssions (Technical) : As Plans4, I need comments and advises from frequent Real Time PCR users. What kind of features shall I add to/cut from Chai qPCR?
+2. [Discussion (Technical)](https://github.com/hisashin/NinjaPCR/issues/17) : As Plans4, I need comments and advises from frequent Real Time PCR users. What kind of features shall I add to/cut from Chai qPCR?
 
 3. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
 
-4. Commercial Real Time PCR(s) and expensive expendables : To compare the results, I must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). We're currently based in Tokyo Japan.
-
-5. Maybe more. I will add them later.
+4. Expensive commercial Real Time PCR(s) and expendables : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan.
 
 ### References
 
