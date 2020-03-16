@@ -32,7 +32,7 @@ Because our NinjaPCR is only one thermal cycler that completes these features.
 
 ### Need Help
 
-1. Donation : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan. We are accepting donations through [One-Time PayPal](https://paypal.me/ninjapcr), [Patreon (Shingo)](https://www.patreon.com/hisashin) and [Patreon (Mariko)](https://www.patreon.com/maripogoda).
+1. Donation : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan. We are accepting donations through One-Time [PayPal](https://paypal.me/ninjapcr) or Monthly Patreon ([Shingo](](https://www.patreon.com/hisashin) ) and [Mariko](https://www.patreon.com/maripogoda)).
 
 2. [Discussion (Social)](https://github.com/hisashin/NinjaPCR/issues/16) : How to avoid misleading and panic I'm fed up with. I think EVERY knowledges including each step, how to make required facilities (ex. room with bio safety level 2, depressurized room, autoclave) should be opened together but that exceeds our limit.
 
