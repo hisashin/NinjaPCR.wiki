@@ -22,7 +22,7 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 1. Support at least FAM that's enough to detect COVID-19. Multiplex is better.
 
-2. WiFi and most precise thermal control with simulation model will be inherited.
+2. WiFi and thermal simulation model will be inherited.
 
 3. I will remove peltier and it will look like [miniPCR](https://www.minipcr.com/). It will cover from room temperature to 100℃.
 
