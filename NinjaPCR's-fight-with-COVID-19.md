@@ -30,6 +30,8 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 5. I think everything should be opened under GPL v3 instead of Apache License v2.0 to keep things opened.
 
+6. We will write console from scratch with event-driven modern programming.
+
 ### Need Help
 
 1. Donation : To compare the results, we must buy commercial Real Time PCR(s) that costs more than 10 thousand dollars per each (Wow). Expendables for Real-Time PCR are also more expensive than usual thermal cycler. If you kindly let us use yours or donate, it's really helpful. We're currently based in Tokyo Japan. We are accepting donations through One-Time [PayPal](https://paypal.me/ninjapcr) or Monthly Patreon ([Shingo](https://www.patreon.com/hisashin) and [Mariko](https://www.patreon.com/maripogoda)).
