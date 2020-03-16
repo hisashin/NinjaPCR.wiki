@@ -4,4 +4,4 @@ Real-Time PCR Upgrade Reports
 
 Customer Support
 ---
-* [How to update your firmware](https://github.com/hisashin/NinjaPCR/wiki/Firmware-Update)
+* [How to update your firmware to the latest](https://github.com/hisashin/NinjaPCR/wiki/Firmware-Update)
