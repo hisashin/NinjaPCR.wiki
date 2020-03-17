@@ -24,7 +24,7 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 2. WiFi and thermal simulation model will be inherited.
 
-3. I will remove peltier and it will look like [miniPCR](https://www.minipcr.com/). It will cover from room temperature to 100℃.
+3. No more peltier. It looks like [miniPCR](https://www.minipcr.com/) covering from room temperature to 100℃.
 
 4. [Chai qPCR](https://www.chaibio.com/openqpcr) (Apache License v2.0) is 6 year old project. Ours should be more challenging but no idea what's in need.
 
