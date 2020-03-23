@@ -16,7 +16,7 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 2. Most precise temperature control with thermal simulation model : Thermometer on PCR tube holder or heater is not enough.
 
-3. Support WiFi : PC is not needed. You can use it with iOS/Android phones. That doesn't mean you need internet. [Access Point Mode](https://github.com/hisashin/NinjaPCR-web) is ready for offiline usage.
+3. Support WiFi : PC is not needed. You can use it with iOS/Android phones. That doesn't mean you need internet. [Access Point Mode](https://github.com/hisashin/NinjaPCR-web) is ready for offline usage.
 
 ### Plans
 
