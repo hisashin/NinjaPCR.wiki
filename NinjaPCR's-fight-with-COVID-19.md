@@ -44,6 +44,8 @@ Because our NinjaPCR is only one thermal cycler in the world that completes thes
 
 4. Factories (maybe in China) : Small but custom mold for film heater is required. I wish friends in Shenzhen give me a help. Custom shaped filter glass, aluminium CNC is also welcomed.
 
+5. Tools : We already have metal CNC (for tube holder) and Ultimaker2+. Need access to laser cutter (for cutting MDF board) and high resolution resin printer like Form2 (for mechanical parts) in Tokyo.
+
 ### References
 
 1. [NinjaPCR](https://github.com/hisashin/NinjaPCR) : thermal cycler we made deriving from OpenPCR. (Open sourced / Kit / USD499)
