@@ -1,5 +1,6 @@
 Real-Time PCR Upgrade Reports
 ---
+* 2020 Mar 27 : [Create Progress Chart](https://docs.google.com/spreadsheets/d/1iU2gII_kSwVGeW8FTEcDqT59ksJSpKEOyM9GNM40jL0/edit#gid=0)
 * 2020 Mar 24 : [BioClub Tokyo: Ninja qPCR Kick-off](https://www.facebook.com/events/203852444227156/?active_tab=about)
 * 2020 Mar 17 : [NinjaPCR's fight with COVID-19](https://github.com/hisashin/NinjaPCR/wiki/NinjaPCR's-fight-with-COVID-19)
 
