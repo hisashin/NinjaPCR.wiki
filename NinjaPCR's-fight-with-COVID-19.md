@@ -1,3 +1,4 @@
+Updates : [My presentation at Virtually Maker Faire 2020 introducing NinjaPCR/LAMP/qPCR](https://www.facebook.com/makemagazine/videos/1309695936033035/) (2020 May 23 )
 Updates : [NinjaLAMP](https://github.com/hisashin/NinjaLAMP) released as byproduct and successfully worked with positive control synthesized oligo at Columbia University, NY (2020 Apr 25 )
 
 We are upgrading NinjaPCR into **Open-sourced easy-to-use affordable Real-Time PCR**. Typical commercial Real-Time PCR costs more than **USD20K-200K** and our current target kit parts price is **USD300 or less**. THAT MUST BE USED UNDER CONTROL (ex. official tests in developing countries) not to make too long lines at hospital. How? Let me list facts, plans and need help.
